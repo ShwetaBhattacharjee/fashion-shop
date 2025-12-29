@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import ProductCard from "@/components/ProductCard";
-import { fragranceProducts } from "@/michael-cinco-website/src/lib/data";
+import { fragranceProducts } from "@/lib/data";
 
 export default function Fragrance() {
   return (
